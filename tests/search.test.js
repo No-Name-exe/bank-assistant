@@ -4,7 +4,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { buildIndex, search, tokenize } from "../app/bm25.js";
+import { buildIndex, search, tokenize } from "../lib/bm25.js";
 
 const DOCS = [
   {

@@ -1,13 +1,16 @@
 {
   "name": "bank-assistant",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "description": "Помощник по удержанию клиентов — клиентский RAG на BM25 и WebLLM (Zero-Server)",
+  "description": "Помощник по удержанию клиентов — клиент-серверный RAG на BM25 и GigaChat API",
   "scripts": {
     "corpus": "node corpus.js",
     "test": "node --test tests/",
     "benchmark": "node benchmark/run.js",
-    "server": "node server.js"
+    "server": "node server.js",
+    "start": "node server.js",
+    "check:provider": "node tools/check-gigachat.mjs",
+    "certs": "node tools/fetch-certs.mjs"
   }
 }

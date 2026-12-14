@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { buildIndex, search } from "../app/bm25.js";
+import { buildIndex, search } from "../lib/bm25.js";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TOP_K = 5;

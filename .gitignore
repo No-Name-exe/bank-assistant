@@ -1,0 +1,4 @@
+.env
+certs/*.crt
+certs/*.pem
+certs/*.cer
